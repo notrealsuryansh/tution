@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Sunriser Success Point</title>
+  <desc id="desc">School tuition, foundation classes and entrance preparation</desc>
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <rect x="54" y="54" width="1092" height="522" rx="34" fill="#efe8dc" stroke="#ded5c8" stroke-width="3"/>
+  <circle cx="177" cy="183" r="78" fill="#571f30"/>
+  <path d="M117 235h120M137 226a42 42 0 0 1 80 0M177 140v-27M140 153l-19-19M214 153l19-19" fill="none" stroke="#f6d29d" stroke-width="10" stroke-linecap="round"/>
+  <text x="300" y="205" fill="#24221f" font-family="Georgia, serif" font-size="58" font-weight="600">Sunriser</text>
+  <text x="300" y="270" fill="#571f30" font-family="Arial, sans-serif" font-size="40" letter-spacing="5">SUCCESS POINT</text>
+  <line x1="120" y1="370" x2="1080" y2="370" stroke="#c6a8a4" stroke-width="3"/>
+  <text x="120" y="450" fill="#571f30" font-family="Georgia, serif" font-size="42">Tuition for school.</text>
+  <text x="120" y="510" fill="#5e554c" font-family="Arial, sans-serif" font-size="30">Preparation for what comes next.</text>
+</svg>
