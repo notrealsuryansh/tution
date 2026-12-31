@@ -74,6 +74,7 @@ h1 em{color:var(--wine);font-weight:400}
 .contact h2{font-size:clamp(1.8rem,4vw,2.6rem)}
 .contact-actions{margin-top:0;flex-shrink:0}
 .footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:48px;padding-block:16px;border-top:1px solid var(--line)}
+.credit{color:var(--muted);font-size:.84rem}.credit a{text-decoration:underline;text-underline-offset:.18em}.footer{flex-wrap:wrap}
 dialog{background:var(--white);color:var(--ink);width:min(460px,calc(100% - 24px));border:1px solid var(--line);border-radius:14px;padding:24px}
 dialog::backdrop{background:rgb(33 19 23 / .65)}
 .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
