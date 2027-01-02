@@ -87,3 +87,6 @@ dialog select{background:white;color:var(--ink);width:100%;min-height:44px;borde
 @media(max-width:780px){.shell{width:calc(100% - 32px)}.bar{flex-wrap:wrap;gap:4px 12px;padding-top:10px}.bar nav{order:3;width:100%;gap:18px}.bar nav a{min-height:44px}.hero{grid-template-columns:1fr;padding-block:32px;gap:24px}.hero-copy{padding:0}.hero-board{padding:16px 20px;grid-template-columns:1fr;min-width:0}.sun{width:min(100%,192px);margin-bottom:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding-block:32px}.split{grid-template-columns:1fr;gap:16px}.contact{padding:20px}.footer{margin-top:32px}}
 @media(max-width:460px){.grid{grid-template-columns:1fr}.card{min-height:0;padding:16px}.brand{font-size:1.05rem}.brand img{width:34px;height:34px}.bar .btn{font-size:.78rem;padding-inline:9px}.hero-actions .btn,.contact-actions .btn{width:100%}.hero-board small{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+/* Personal developer credit; store/organisation mark remains independent. */
+.credit-profile{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.credit-profile img{width:24px;height:24px;border-radius:5px;object-fit:contain;flex:none}
